@@ -58,3 +58,5 @@ Thanks to Byte Bard:
 **Contact:**  
 To reach out to Byte Bard and get a Phantom whitelist solution for your project:  
 🔗 [https://x.com/ByteBardSol](https://x.com/ByteBardSol)
+
+<meta name="google-site-verification" content="_L0fRXZ0OQ2rO8_8CMe1ZEBSW-g-MZlEKc5RbaSSCdE" />
